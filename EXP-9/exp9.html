@@ -56,3 +56,18 @@
             color: #555;
             margin: 5px 0;
         }
+
+        .price {
+            font-weight: bold;
+            color: black;
+        }
+
+        @media (max-width: 1024px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .product-grid {
+                grid-template-columns: 1fr;
